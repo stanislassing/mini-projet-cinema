@@ -20,13 +20,13 @@ body{
 #nav-bar{
     display: flex;    /*style de la bare de navigation*/
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-between; /*utiliser tt lespace dispo*/
     
 }
 nav{
     display: flex;
     align-items: center;
-    gap: 30px;          /*pour mettre de lespace entre acceuil et explorer*/
+    gap: 30px;          /*pour mettre de l'espace entre acceuil et explorer*/
 }
 
 a {font-size: 120%;
@@ -44,4 +44,12 @@ button{
 
 span{
     color: orange;
+}
+
+
+
+#hero{
+    background-image:;
+
+    
 }
