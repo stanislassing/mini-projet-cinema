@@ -1,0 +1,47 @@
+/*style des ordinateur: par defaut*/
+:root{
+--background-color:black;
+--text-color: aliceblue;
+--link-color:aliceblue;
+}
+
+body{
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+
+#titre{
+    font-size: 200%;
+    text-transform: uppercase;
+}
+
+
+#nav-bar{
+    display: flex;    /*style de la bare de navigation*/
+    align-items: center;
+    justify-content: space-between;
+    
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 30px;          /*pour mettre de lespace entre acceuil et explorer*/
+}
+
+a {font-size: 120%;
+    color: var(--link-color);
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline wheat;
+}
+
+button{
+    display: block;
+    margin-left: auto;
+}
+
+span{
+    color: orange;
+}
