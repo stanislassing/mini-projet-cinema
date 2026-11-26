@@ -20,6 +20,37 @@
     </header>
     <hr>
 
+    <input id="barre" placeholder="Rechercher">
+<div id="resultat"></div>
+<script>
+  let barre = document.getElementById("barre");
+  let resultat = document.getElementById("resultat");
+barre.oninput = function() {
+    let mot = barre.value;
+     fetch("https://www.omdbapi.com/?apikey=5898c1e2&s=" + mot)
+        .then(reponse => reponse.json())
+        .then(donnees => {
+          
+          resultat.innerHTML = "";
+
+          if (donnees.Search) {
+            for (let item of donnees.Search) {
+              resultat.innerHTML += `
+                <div>
+                  <h3>${item.Title} (${item.Year})</h3>
+                  <img src="${item.Poster}" width="150">
+                </div>
+              `;
+            }
+          } else {
+            resultat.innerHTML = "Aucun film trouvé.";
+          }
+
+        });
+    };
+  </script>
+
+
 
 
 
