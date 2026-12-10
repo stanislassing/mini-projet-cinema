@@ -174,4 +174,10 @@ main {
 }
 
 /* Input et bouton */
+#formulaire {
+    display: flex;
+}
 
+#submit {
+    margin-left: 0;
+}
