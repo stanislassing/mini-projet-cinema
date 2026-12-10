@@ -15,7 +15,7 @@ Ce projet a été réalisé dans le cadre d'un mini-projet de développement web
 - **Navigation :** passage entre les différentes pages de l'application.
 - **Données dynamiques :** récupération des informations cinématographiques grâce à l'API OMDb.
 
-## 🛠️ Technologies utilisées
+ Technologies utilisées
 
 - **HTML5 :** structure des différentes pages.
 - **CSS3 :** mise en forme et adaptation de l'interface.
