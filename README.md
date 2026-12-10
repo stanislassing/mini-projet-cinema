@@ -10,15 +10,15 @@ Ce projet a été réalisé dans le cadre d'un mini-projet de développement web
  Fonctionnalités
 
 - **Page d'accueil :** présentation de BOOMCINEMA et découverte des films et séries tendance.
-- **Recherche :** possibilité de rechercher des films et des séries à partir de leur titre.
-- **Détails des films :** consultation des informations détaillées d'un film sélectionné.
+- ** page de Recherche :** possibilité de rechercher des films et des séries à partir de leur titre.
+- **page movie :** consultation des informations détaillées d'un film sélectionné.
 - **Navigation :** passage entre les différentes pages de l'application.
 - **Données dynamiques :** récupération des informations cinématographiques grâce à l'API OMDb.
 
  Technologies utilisées
 
-- **HTML5 :** structure des différentes pages.
-- **CSS3 :** mise en forme et adaptation de l'interface.
+- **HTML:** structure des différentes pages.
+- **CSS :** mise en forme et adaptation de l'interface.
 - **JavaScript :** interactions, manipulation du DOM et gestion des données.
 - **Fetch API :** communication avec une API externe.
 - **Async/Await :** gestion des opérations asynchrones.
