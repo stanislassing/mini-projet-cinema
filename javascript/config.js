@@ -22,10 +22,10 @@ return data
 export async function rechercherFilms(titre) {
     const url=`https://www.omdbapi.com/?apikey=${API_KEY}&s=${encodeURIComponent(titre)}`;
     return charger(url)
-}
+};
 
  export async function obtenirFilm(id) {
-    const url=`https://www.omdbapi.com/?apikey=${API_KEY}&s=${id}`;
+    const url=`https://www.omdbapi.com/?apikey=${API_KEY}&i=${id}`;
 
     return charger(url)
-}
+};

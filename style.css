@@ -161,3 +161,17 @@ hr{
     margin-top: 100px;
  }
 
+ /* Organisation générale */
+
+body { min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Le contenu prend l'espace disponible */
+main {
+    flex: 1;
+}
+
+/* Input et bouton */
+
