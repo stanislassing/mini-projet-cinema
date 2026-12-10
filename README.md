@@ -25,5 +25,5 @@ Ce projet a été réalisé dans le cadre d'un mini-projet de développement web
 - **OMDb API :** récupération des informations sur les films et les séries.
 - **Git & GitHub :** gestion des versions et hébergement du code source.
 
----
+
 lien du depot GITHUB:https://github.com/stanislassing/mini-projet-cinema.git
