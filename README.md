@@ -35,14 +35,7 @@ Pour utiliser BoomCinema, vous devez posséder votre propre clé API OMDb.
 2. Téléchargez ou clonez le projet depuis GitHub.
 3. Dans le dossier `javascript/`, copiez le fichier `api.example.js`.
 4. Renommez la copie en `api.js`.
-5. Ouvrez `api.js` et remplacez `VOTRE_CLE_API` par votre clé personnelle.
-
-Exemple :
-
-```javascript
-export const API_KEY = "VOTRE_CLE_PERSONNELLE";
-```
-
+5. Ouvrez `apiExample.js` et remplacez `VOTRE_CLE_API` par votre clé personnelle.
 6. Enregistrez le fichier.
 7. Lancez le projet avec Live Server.
 
