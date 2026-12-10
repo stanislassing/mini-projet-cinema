@@ -10,7 +10,7 @@ Ce projet a été réalisé dans le cadre d'un mini-projet de développement web
  Fonctionnalités
 
 - **Page d'accueil :** présentation de BOOMCINEMA et découverte des films et séries tendance.
-- ** page de Recherche :** possibilité de rechercher des films et des séries à partir de leur titre.
+- **page de Recherche :** possibilité de rechercher des films et des séries à partir de leur titre.
 - **page movie :** consultation des informations détaillées d'un film sélectionné.
 - **Navigation :** passage entre les différentes pages de l'application.
 - **Données dynamiques :** récupération des informations cinématographiques grâce à l'API OMDb.
